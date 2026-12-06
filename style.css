@@ -62,6 +62,22 @@ form{
     color: #e2e8f0 ;
     text-align: center ;
 }
+#nameError{
+    color: red ;
+    text-align: center ;
+}
+#emailError{
+    color: red ;
+    text-align: center ;
+}
+#messageError{
+    color: red ;
+    text-align: center ;
+}
+#formSuccess{
+    color: green ;
+    text-align: center ;
+}
 ul{
     color: #e2e8f0 ;
     list-style: none ;

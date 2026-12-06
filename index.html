@@ -43,7 +43,7 @@
         <h2>About me</h2>
             <p>
                 My name is Varre Manoj Kumar studying third year B.Tech in Computer Science and Engineering at
-                 Avanthi Institute of Engineering and technology. 
+                 Avanthi Institute of Engineering and Technology. 
                  I am passionate about web development and have experience in building responsive and user-friendly websites.
                   I have a basic knowledge of HTML, CSS, JavaScript, Java programming language,
                    SQL,basics of python and exposure to Artificial intelligence
@@ -95,7 +95,7 @@
             <h3 class="card-title">Portfolio Website</h3>
             
             <p class="card-text">A personal portfolio website showcasing my skills, projects, and contact information.</p>
-            <a href="#" class="btn btn-primary">View</a>
+            <a href="https://github.com/manojkumarvarre/task-1" class="btn btn-primary">View</a>
           </div>
         </div>
         </div>
@@ -106,16 +106,20 @@
     
  <section id="contact">
         <h2>Contact</h2>
-           <form>
+           <form id="contactform" novalidate>
             
-             <label>Name: <input type="text" name="name" required></label><br>
-            <br>
+             <label>Name: <input id="name" type="text" name="name" required></label><br>
+             <span id="nameError"></span><br>
             
-            <label> Email: <input type="email" name="email" required></label><br>
+            
+            <label> Email: <input id="email" type="email" name="email" required></label><br>
+            <span id="emailError"></span>
             <br>
-            <label> Message: <textarea name="message" required></textarea></label><br>
+            <label> Message: <textarea id="message" required></textarea></label><br>
+            <span id="messageError"></span>
             <br>
             <input type="submit" value="Submit">
+            <span id="formSuccess"></span>
             
            </form>
         </section>
@@ -124,5 +128,6 @@
         </footer>
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
 </body>
 </html>
