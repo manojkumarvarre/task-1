@@ -4,22 +4,35 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My portfolio</title>
-
+   
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
        
         <h1>Manoj Kumar|Portfolio</h1>
+        <div class="container">
         <nav>
-            <ul>
-    <li> <a href="#home">Home</a></li>
-   <li><a href="#about-me">about</a></li> 
-    <li><a href="#skills">Skills</a></li>
-    <li><a href="#projects">Projects</a></li>
-   <li><a href="#contact">Contact</a></li>
-    </ul>
-
+          <ul class="nav nav-tabs">
+  <li class="nav-item">
+    <a class="nav-link active" aria-current="page" href="#home">home</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="#about-me">about</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="#skills">skills</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="#projects">projects</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="#contact">contact</a>
+  </li>
+</ul>
 </nav>
+</div>
    </header>
     <section id="home">
         <h2>Manoj kumar</h2>
@@ -52,26 +65,45 @@
             
             </ul>
         </section>
-         <section id="projects">
-            <h2>Projects</h2>
-            <div>
-                <h2>1. Portfolio Website</h2>
-                    <p> A personal portfolio website showcasing my skills, projects, and contact information.</p>
-                    <a href="#">View Project</a>
-            </div>   
-            <div>           
-                       <h2>2. Vehicle GPT</h2>
-               <p> A web application that uses generative AI to provide information about vehicles, 
-                including specifications,reviews, and resources for further research.</p>
-                 <a href="#">View Project</a>
-            </div>
-            <div>
-                <h2>3. Student Management System</h2>
-                <p> A web based application that allows users to manage student records,
-                     including their projects, grades , and information.</p>
-                <a href="#">View Project</a>
-            </div>
-        </section>
+  <section id="projects">
+  <h2>Projects</h2>
+  <div class="container">
+    <div class="row">
+      <div class="col-12 col-md-4">
+        <div class="card">
+          <div class="card-body">
+            <h3 class="card-title">vehicle GPT</h3>
+            
+            <p class="card-text">A chatbot that used to provide information about vehicles.</p>
+            <a href="https://github.com/manojkumarvarre/vechilegpt" class="btn btn-primary">View</a>
+          </div>
+        </div>
+      </div>
+        <div class="col-12 col-md-4">
+        <div class="card">
+          <div class="card-body">
+            <h3 class="card-title">project showcase</h3>
+            
+            <p class="card-text">A secure college platform where verified students can showcase their completed technical projects with project details.</p>
+            <a href="https://github.com/manojkumarvarre/college-project-showcase" class="btn btn-primary">View</a>
+          </div>
+        </div>
+        </div>
+        <div class="col-12 col-md-4">
+        <div class="card">
+          <div class="card-body">
+            <h3 class="card-title">Portfolio Website</h3>
+            
+            <p class="card-text">A personal portfolio website showcasing my skills, projects, and contact information.</p>
+            <a href="#" class="btn btn-primary">View</a>
+          </div>
+        </div>
+        </div>
+      </div>
+    </div>
+  
+</section>
+    
  <section id="contact">
         <h2>Contact</h2>
            <form>
@@ -91,6 +123,6 @@
             <p>&copy;  Manoj Kumar. All rights reserved.</p>
         </footer>
 
-
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

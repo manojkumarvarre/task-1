@@ -1,0 +1,91 @@
+body{
+    background-color: #0f172a ;
+    font-family: Arial, sans-serif ;
+ margin: 5px ;
+}
+h1{
+    color: #38bdf8 ;
+    text-align: center ;
+    text-decoration: underline ;
+}
+nav a{
+    color:#0f172a
+}
+
+section{
+    margin: 5px ;
+    padding: 20px ;
+    border: 1px solid white ;
+    border-radius: 5px ;
+    background-color: #1e293b ;
+}
+.card {
+    padding: 10px ;
+    border-radius: 10px ;
+    background-color: hsl(196, 80%, 62%) ;
+    margin: 10px ;
+    display: inline-block ;
+    
+    
+}
+.card-text{
+    color: #0f172a ;
+    text-align: center ;
+}
+img{
+    display: block ;
+    margin-left: auto ;
+    margin-right: auto ;
+   border-radius: 50% ;
+   object-fit: cover ;
+   width: 200px ;
+
+    
+}
+h2{
+    color: #38bdf8 ;
+    text-align: center ;
+    text-decoration: underline ;
+ font-weight: bold ;
+}
+h3{
+    color: #38bdf8 ;
+    text-align: center ;
+   font-weight: bold ;
+}
+p{
+    color: #e2e8f0 ;
+    text-align: center ;
+    font-weight: bold ;
+}
+form{
+    color: #e2e8f0 ;
+    text-align: center ;
+}
+ul{
+    color: #e2e8f0 ;
+    list-style: none ;
+    padding: 10px ;
+    text-align: center ;
+}
+input[type="text"], input[type="email"], textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    margin-top: 6px;
+    margin-bottom: 10px;
+    resize: horizontal;
+    vertical-align: middle;
+    
+}
+input[type="submit"] {
+    background-color: #38bdf8;
+    color: #0f172a;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    
+}
